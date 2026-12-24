@@ -17,3 +17,14 @@ data/*.db-*
 # Local installers and verification files
 OllamaSetup.exe
 hash.txt
+
+# Local Gemini API key notes
+backend/API GEMINI.txt
+
+# Local evaluation results and generated reports
+evaluation/*.csv
+evaluation/*.json
+evaluation/*.jsonl
+
+# Local validator backup
+evaluation/validate_punjabi_responses_v1_backup.py
