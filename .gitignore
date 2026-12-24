@@ -1,0 +1,19 @@
+﻿# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Local databases
+data/*.db
+data/*.db-*
+
+# Local installers and verification files
+OllamaSetup.exe
+hash.txt
